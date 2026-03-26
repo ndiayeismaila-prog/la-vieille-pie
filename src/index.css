@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-corps text-texte-fonce bg-blanc;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brique text-blanc font-corps text-sm font-medium tracking-wider px-8 py-3 transition-all duration-300 hover:bg-brique-hover hover:-translate-y-0.5 hover:shadow-lg;
+  }
+  .btn-outline-light {
+    @apply border border-blanc/60 text-blanc font-corps text-sm tracking-wider px-8 py-3 transition-all duration-300 hover:bg-blanc hover:text-bois;
+  }
+  .btn-outline-dark {
+    @apply border border-brique text-brique font-corps text-sm tracking-wider px-8 py-3 transition-all duration-300 hover:bg-brique hover:text-blanc;
+  }
+  .section-label {
+    @apply font-corps text-or text-xs tracking-[0.25em] uppercase block mb-4;
+  }
+  .section-title {
+    @apply font-titre text-4xl md:text-5xl lg:text-6xl leading-tight;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl;
+  }
+}
+
+/* FullCalendar custom styles */
+.fc-day-today {
+  background: rgba(201, 168, 76, 0.1) !important;
+}
+.fc-button,
+.fc-button-primary {
+  background-color: #8b3a2a !important;
+  border-color: #8b3a2a !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.05em !important;
+}
+.fc-button:hover,
+.fc-button-primary:hover {
+  background-color: #a04535 !important;
+  border-color: #a04535 !important;
+}
+.fc-toolbar-title {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 1.5rem !important;
+  color: #3d2314 !important;
+}
+.fc-daygrid-day:hover {
+  background: #f5efe6 !important;
+}
+.fc-daygrid-day-number {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  color: #4a3728;
+}
+.fc-col-header-cell-cushion {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7a6860;
+  font-weight: 500;
+}
